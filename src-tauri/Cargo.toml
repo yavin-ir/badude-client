@@ -1,0 +1,24 @@
+[package]
+name = "badude-client"
+version = "0.1.0"
+description = "Reader-first Badude client"
+edition = "2021"
+
+[lib]
+name = "badude_client_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.2.0", features = [] }
+
+[dependencies]
+aes-gcm = "0.10.3"
+data-encoding = "2.6.0"
+dirs = "6.0.0"
+open = "5.3.2"
+rand = "0.8.5"
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.140"
+sha2 = "0.10.9"
+tauri = { version = "2.4.0", features = [] }
+thiserror = "2.0.12"
